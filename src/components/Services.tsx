@@ -86,7 +86,7 @@ export function Services({ onBook }: ServicesProps) {
             >
               <span className="sr-only">Записаться на услугу: </span>
               <SafeImage
-                src="/images/craft.jpg"
+                src={`${import.meta.env.BASE_URL}images/craft.jpg`}
                 alt="Демонстрационное изображение: работа барбера над мужской стрижкой"
                 className="absolute inset-0 h-full w-full object-cover object-[center_35%] grayscale-[0.55] transition-all duration-[1200ms] ease-out group-hover:scale-[1.035] group-hover:grayscale-0"
                 loading="lazy"

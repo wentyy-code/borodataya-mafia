@@ -31,7 +31,7 @@ export function About() {
               <div className="absolute -left-3 -top-3 h-full w-full border border-beige/25" aria-hidden="true" />
               <div className="relative overflow-hidden border border-cream/10 bg-graphite">
                 <SafeImage
-                  src="/images/about-detail.jpg"
+                  src={`${import.meta.env.BASE_URL}images/about-detail.jpg`}
                   alt="Демонстрационное изображение: детали работы в мужской парикмахерской"
                   className="aspect-[4/5] w-full object-cover grayscale-[0.5] transition-all duration-1000 hover:scale-[1.02] hover:grayscale-0"
                   loading="lazy"
@@ -50,7 +50,7 @@ export function About() {
 
               <div className="absolute -bottom-10 -right-4 hidden w-[52%] overflow-hidden border-[6px] border-night bg-graphite shadow-2xl sm:block lg:-right-10">
                 <SafeImage
-                  src="/images/detail.jpg"
+                  src={`${import.meta.env.BASE_URL}images/detail.jpg`}
                   alt="Демонстрационное изображение: атмосферная деталь барбершопа"
                   className="aspect-[4/3] w-full object-cover grayscale-[0.45]"
                   loading="lazy"

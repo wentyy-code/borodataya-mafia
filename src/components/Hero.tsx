@@ -13,7 +13,7 @@ export function Hero({ onBook, onServices, onGallery }: HeroProps) {
     <section id="top" className="relative isolate min-h-[100svh] overflow-hidden bg-ink">
       <div className="absolute inset-0">
         <SafeImage
-          src="/images/hero.jpg"
+          src={`${import.meta.env.BASE_URL}images/hero.jpg`}
           alt="Демонстрационное изображение: атмосфера барбершопа"
           className="hero-image h-full w-full object-cover object-[62%_center] lg:object-[center_38%]"
           style={{ filter: "grayscale(0.38) contrast(1.06) brightness(0.68)" }}
